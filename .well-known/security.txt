@@ -1,0 +1,4 @@
+Contact: mailto:support@businessvault.app
+Expires: 2027-12-15T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://businessvault.app/.well-known/security.txt
